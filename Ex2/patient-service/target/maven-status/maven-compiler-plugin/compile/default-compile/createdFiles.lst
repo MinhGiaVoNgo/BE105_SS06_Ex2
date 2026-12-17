@@ -1,0 +1,6 @@
+com\medical\patientservice\service\PatientService.class
+com\medical\patientservice\service\PatientServiceImpl.class
+com\medical\patientservice\controller\PatientController.class
+com\medical\patientservice\entity\Patient.class
+com\medical\patientservice\PatientServiceApplication.class
+com\medical\patientservice\repository\PatientRepository.class
